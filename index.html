@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ᗩᑕᗩᗪEᗰY</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #000;
+            color: white;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+            font-family: 'El Messiri', sans-serif;
+        }
+
+        .background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            z-index: -1;
+            filter: brightness(1);
+        }
+
+        @media (max-width: 768px) {
+            .background {
+                background-image: url('https://abrehamrahi.ir/o/public/cIDjq1l1/');
+                background-size: 100% auto;
+            }
+        }
+
+        @media (min-width: 769px) {
+            .background {
+                background-image: url('https://abrehamrahi.ir/o/public/CSFL3IYa/');
+                background-size: cover;
+            }
+        }
+
+        .content-wrapper {
+            margin-top: 3cm;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            width: 100%;
+        }
+
+        .download-text {
+            text-align: center;
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            color: #00FF00; /* تغییر رنگ به سبز پررنگ */
+            text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.9); /* تغییر سایه متن برای خوانایی بهتر */
+            font-weight: 700;
+            letter-spacing: 0.3px;
+            font-family: 'El Messiri', sans-serif;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 0.5cm;
+            width: 90%;
+            max-width: 1200px;
+            margin-bottom: 30px;
+        }
+
+        .image-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            cursor: pointer;
+            transition: all 0.3s ease;
+            aspect-ratio: 1/1;
+            max-width: 100%;
+        }
+
+        .image-container:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 6px 20px rgba(255, 255, 255, 0.1);
+        }
+
+        .image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+
+        .image-container:hover img {
+            transform: scale(1.08);
+        }
+
+        .ad-container {
+            width: 100%;
+            max-width: 1200px;
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        .ad-image {
+            width: 100%;
+            max-width: 1000px;
+            height: auto;
+            border-radius: 0;
+            box-shadow: none;
+            cursor: pointer;
+            transition: opacity 0.3s ease;
+        }
+
+        .ad-image:hover {
+            opacity: 0.9;
+        }
+
+        @media (max-width: 1024px) {
+            .gallery {
+                grid-template-columns: repeat(4, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .gallery {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .download-text {
+                font-size: 1.2rem;
+                margin-bottom: 12px;
+            }
+
+            .content-wrapper {
+                margin-top: 2cm;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .gallery {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .download-text {
+                font-size: 1.1rem;
+                margin-bottom: 10px;
+            }
+
+            .content-wrapper {
+                margin-top: 1.5cm;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="background"></div>
+
+    <div class="content-wrapper">
+        <div class="download-text">برای دانلود کلیک کن</div>
+
+        <div class="gallery">
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/3R8EJKF2/">
+                <img src="https://abrehamrahi.ir/o/public/3R8EJKF2/" alt="عکس ۱">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/6OsNoQqk/">
+                <img src="https://abrehamrahi.ir/o/public/6OsNoQqk/" alt="عکس ۲">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/tKCZfSLg/">
+                <img src="https://abrehamrahi.ir/o/public/tKCZfSLg/" alt="عکس ۳">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/jOJkooYn/">
+                <img src="https://abrehamrahi.ir/o/public/jOJkooYn/" alt="عکس ۴">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/wyFVkXBs/">
+                <img src="https://abrehamrahi.ir/o/public/wyFVkXBs/" alt="عکس ۵">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/mCMUYZ4u/">
+                <img src="https://abrehamrahi.ir/o/public/mCMUYZ4u/" alt="عکس ۶">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/2eIHWQTz/">
+                <img src="https://abrehamrahi.ir/o/public/2eIHWQTz/" alt="عکس ۷">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/b5Sk5qeI/">
+                <img src="https://abrehamrahi.ir/o/public/b5Sk5qeI/" alt="عکس ۸">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/JjYrBoXL/">
+                <img src="https://abrehamrahi.ir/o/public/JjYrBoXL/" alt="عکس ۹">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/bXNGIZIC/">
+                <img src="https://abrehamrahi.ir/o/public/bXNGIZIC/" alt="عکس ۱۰">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/eMT8TM0K/">
+                <img src="https://abrehamrahi.ir/o/public/eMT8TM0K/" alt="عکس ۱۱">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/JCtaLFBB/">
+                <img src="https://abrehamrahi.ir/o/public/JCtaLFBB/" alt="عکس ۱۲">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/6nDOJc30/">
+                <img src="https://abrehamrahi.ir/o/public/6nDOJc30/" alt="عکس ۱۳">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/sYNoPYwc/">
+                <img src="https://abrehamrahi.ir/o/public/sYNoPYwc/" alt="عکس ۱۴">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/mEhD32z7/">
+                <img src="https://abrehamrahi.ir/o/public/mEhD32z7/" alt="عکس ۱۵">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/FyCLkxeM/">
+                <img src="https://abrehamrahi.ir/o/public/FyCLkxeM/" alt="عکس ۱۶">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/YDhiLqqF/">
+                <img src="https://abrehamrahi.ir/o/public/YDhiLqqF/" alt="عکس ۱۷">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/rbNgf1jJ/">
+                <img src="https://abrehamrahi.ir/o/public/rbNgf1jJ/" alt="عکس ۱۸">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/Qz5lkne9/">
+                <img src="https://abrehamrahi.ir/o/public/Qz5lkne9/" alt="عکس ۱۹">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/cHLYtGIG/">
+                <img src="https://abrehamrahi.ir/o/public/cHLYtGIG/" alt="عکس ۲۰">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/mgdfR5K4/">
+                <img src="https://abrehamrahi.ir/o/public/mgdfR5K4/" alt="عکس ۲۱">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/XeQKog90/">
+                <img src="https://abrehamrahi.ir/o/public/XeQKog90/" alt="عکس ۲۲">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/h6DvKcYt/">
+                <img src="https://abrehamrahi.ir/o/public/h6DvKcYt/" alt="عکس ۲۳">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/iD5iD4LB/">
+                <img src="https://abrehamrahi.ir/o/public/iD5iD4LB/" alt="عکس ۲۴">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/BQVdDWAh/">
+                <img src="https://abrehamrahi.ir/o/public/BQVdDWAh/" alt="عکس ۲۵">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/uXeZvUuP/">
+                <img src="https://abrehamrahi.ir/o/public/uXeZvUuP/" alt="عکس ۲۶">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/uTrFj0kg/">
+                <img src="https://abrehamrahi.ir/o/public/uTrFj0kg/" alt="عکس ۲۷">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/pBF2FO6v/">
+                <img src="https://abrehamrahi.ir/o/public/pBF2FO6v/" alt="عکس ۲۸">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/cL74FJqd/">
+                <img src="https://abrehamrahi.ir/o/public/cL74FJqd/" alt="عکس ۲۹">
+            </div>
+            <div class="image-container" data-src="https://abrehamrahi.ir/o/public/bZRjVkQF/">
+                <img src="https://abrehamrahi.ir/o/public/bZRjVkQF/" alt="عکس ۳۰">
+            </div>
+        </div>
+
+        <div class="ad-container">
+            <a href="https://eitaa.com/pichub" target="_blank">
+                <img src="https://abrehamrahi.ir/o/public/UgIFfDB4/" alt="آگهی" class="ad-image">
+            </a>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const imageContainers = document.querySelectorAll('.image-container');
+            
+            imageContainers.forEach(container => {
+                container.addEventListener('click', function() {
+                    const imageUrl = this.getAttribute('data-src');
+                    downloadImage(imageUrl);
+                });
+            });
+            
+            function downloadImage(url) {
+                const fileName = url.substring(url.lastIndexOf('/') + 1);
+                
+                const a = document.createElement('a');
+                a.href = url;
+                a.download = fileName;
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+            }
+        });
+    </script>
+</body>
+</html>
